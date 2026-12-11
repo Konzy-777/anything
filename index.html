@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Formkit — Digital goods for creatives</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.6 12C-2.1 5.9 6.8 -1 12 5.6 17.2 -1 26.1 5.9 20.4 12Z"/></symbol>
+<symbol id="star" viewBox="-20 -20 40 40"><path id="spoke" d="M0 -20V20M-20 0H20"/><use href="#spoke" transform="rotate(30)"/><use href="#spoke" transform="rotate(60)"/></symbol>
+</defs></svg>
+<header><a class="logo" href="./"><svg aria-hidden="true"><use href="#star"/></svg>Formkit</a>
+<nav><a href="#shop" id="shoplink">Shop</a><a href="#faq">FAQ</a></nav>
+<button id="saved"><svg><use href="#heart"/></svg>Saved <span>0</span></button></header>
+<main>
+<section class="hero"><h1>Digital goods for<br>creative minds<span>.</span></h1>
+<p>Wallpapers, textures, and prints by Formkit.</p>
+<a href="#shop" class="dark" id="browse">Browse products <svg viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></svg></a></section>
+<section id="shop"><div class="row"><h2>Shop all</h2><div id="filters"></div></div>
+<div id="grid"></div></section>
+<section id="faq"><h2>Frequently asked questions</h2>
+<details><summary>How do I get my files?</summary>For available products, follow the checkout link in the product preview. The checkout provider handles payment and file delivery. Sample items are unavailable for purchase.</details>
+<details><summary>Will I receive a physical print?</summary>All products are digital downloads. You can print the artwork at home or take the file to a local print shop.</details>
+<details><summary>Where are my saved items?</summary>Choose Saved at the top of the page. Your selections stay in this browser on this device.</details>
+</section></main>
+<footer>© 2026 Formkit<a href="#">Back to top ↑</a></footer>
+<dialog aria-labelledby="name"><button id="close" aria-label="Close preview">×</button><img alt=""><div><small></small><h2 id="name"></h2><p></p><a class="dark" hidden>Buy now ↗</a><strong>Sample product · Checkout unavailable</strong></div></dialog>
+<script src="catalog.js"></script><script src="shop.js"></script>
+</body></html>
